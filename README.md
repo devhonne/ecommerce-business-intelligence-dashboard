@@ -196,7 +196,12 @@ PGDATABASE=ecommerce_analytics
 PGUSER=postgres
 PGPASSWORD=your_actual_postgres_password
 ```
+### 3. Launch the Streamlit Dashboard
 
+Run the following command from the project root:
+
+```powershell
+streamlit run app.py
 ---
 
 ## Execution & Testing Commands
